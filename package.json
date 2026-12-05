@@ -193,5 +193,8 @@
   ],
   "engines": {
     "node": ">=22.22.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
   }
 }
